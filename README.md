@@ -9,17 +9,16 @@
 | :--------- | :------------------------------------------------------------------: | :---------------------------------------- |
 | **SOSO 机器人** | [@soso](https://t.me/soso?start=a_6294881820) | 关键词搜索群组/频道/视频，带 “SOSO” 后缀可赚取 0.5 USDT，投放广告，充值优惠👉 [广告折扣](https://t.me/SosoCnBot?start=usecode_ad888)|
 | JISO  | [@jiso](https://t.me/jiso?start=a_6294881820)             | 发送词语帮你找到有趣的群、频道、视频、音乐、电影、新闻 |
-|海搜|[@haisou](https://t.me/haisou?start=a_7202424896)|发送关键词，即可发现频道、群组、视频、音乐、图片、文件与帖子|
 | 神马搜索(签到有收益)   | [@smss](https://t.me/smss?start=spread_7202424896)                  | 发送词语即可搜索关联群组与频道资源    |
 | 超级索引  | [@CJSY](https://t.me/CJSY?start=7202424896)                  | 发送词语即可搜索关联群组与频道资源     |
 | 快搜  | [@kuai](https://t.me/kuai?start=ad_7202424896)             | 发送词语帮你找到有趣的群、频道、视频、音乐、电影、新闻，充值优惠👉 [广告折扣](https://t.me/kuai?start=ad_3B44YPB)|
 | **萝卜搜索** | [@Robosearchbot](https://t.me/Robosearchbot?start=7202424896) | 帮你发现有趣群组、频道、视频、音乐、电影、新闻 |
 | **积木搜索** | [@jimux](https://t.me/jimux?start=ref_7202424896) | 帮你发现有趣群组、频道、视频、音乐、电影、新闻 |
 | **蚂蚁搜索** | [@antSeekBot](https://t.me/antSeekBot?start=ref_NzIwMjQyNDg5Ng) | 帮你发现有趣群组、频道、视频、音乐、电影、新闻 |
+|海搜|[@haisou](https://t.me/haisou?start=a_7202424896)|发送关键词，即可发现频道、群组、视频、音乐、图片、文件与帖子|
 | ~~极搜JiSou~~| ~~[@jisou](https://t.me/jisou2?start=a_7202424896)~~ | 已注销 |
-| **🚀 机场推荐** | [@jichangtuijian](https://github.com/vpnnav/jichangtuijian) | 2026年最新低价高速机场推荐、机场大全、VPN导航、机场导航 |
-| 赔钱机场      |       [官网](https://xn--mes358aby2apfg.com/register?code=ZiP66w57)      | 全网最便宜机场，18块1000G不限时流量 |
-| 快连      |       [官网](https://8m5tnb.onelink.me/0Iq2/ozre7hac)      | 支持试用，全网人数使用最多的VPN，客户端运行小白用户推荐 |
+| **🚀 机场导航** | [@vpndaohang](vpndaohang.com) | 2026年最新低价高速机场推荐、机场大全、VPN导航、机场导航 |
+| 赔钱机场      |       [官网](https://xn--mes358aby2apfg.com/register?code=ZiP66w57)      | 全网最便宜机场1元/月 |
 | **🤖 AI导航站** | [https://ai.0xnav.com/](https://ai.0xnav.com/) | AI工具集官网| 10000+ AI工具集合，国内外AI工具集导航大全 |
 | ⚡️能量闪租⚡️     |       **`TGuXv6H1s84cmQZk7akvWHC6P789999999`**      | 🟩1笔USDT转帐能量: 3TRX </br> 🟨2笔USDT转帐能量: 6TRX |
 | ⚡️TRX闪兑     |       **`TY4etzSftahyH5DYDMq5kDuPs93VVVVVVV`**      | TRX-USDT24小时自动兑换，1U起兑 |
