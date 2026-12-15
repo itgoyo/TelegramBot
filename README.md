@@ -18,7 +18,7 @@
 | **积木搜索** | [@jimux](https://t.me/jimux?start=ref_7202424896) | 帮你发现有趣群组、频道、视频、音乐、电影、新闻 |
 | **蚂蚁搜索** | [@antSeekBot](https://t.me/antSeekBot?start=ref_NzIwMjQyNDg5Ng) | 帮你发现有趣群组、频道、视频、音乐、电影、新闻 |
 | ~~极搜JiSou~~| ~~[@jisou](https://t.me/jisou2?start=a_7202424896)~~ | 已注销 |
-| **🚀 机场导航** | [@vpndaohang](vpndaohang.com) | 2026年最新低价高速机场推荐、机场大全、VPN导航、机场导航 |
+| **🚀 机场导航** | [@vpndaohang](https://www.vpndaohang.com) | 2026年最新低价高速机场推荐、机场大全、VPN导航、机场导航 |
 | 赔钱机场      |       [官网](https://xn--mes358aby2apfg.com/register?code=ZiP66w57)      | 全网最便宜机场1元/月 |
 | **🤖 AI导航站** | [https://ai.0xnav.com/](https://ai.0xnav.com/) | AI工具集官网| 10000+ AI工具集合，国内外AI工具集导航大全 |
 | ⚡️能量闪租⚡️     |       **`TGuXv6H1s84cmQZk7akvWHC6P789999999`**      | 🟩1笔USDT转帐能量: 3TRX </br> 🟨2笔USDT转帐能量: 6TRX |
