@@ -483,4 +483,4 @@ api-hash: a3406de8d171bb422bb6ddf3bbd800e2
 | letmebot | [@letmebot](https://t.me/letmebot) | 快捷搜索回复工具。 |
 | WikiRobot | [@WikiRobot](https://t.me/WikiRobot) | 定时消息机器人。 |
 | midi2wavebot | [@midi2wavebot](https://t.me/midi2wavebot) | MIDI 转 MP3。 |
-
+| **No Limit AI 无限制大模型** | [@NoLimitAIHubBot](https://t.me/NoLimitAIHubBot) | 免注册体验无审查 AI 对话与高清生图，支持酒馆/API接入，频道 [@NoLimitAIHub](https://t.me/NoLimitAIHub) |
