@@ -18,6 +18,7 @@
 | **微搜** | [@weiso](https://t.me/weiso?start=a_7202424896) | 帮你发现有趣群组、频道、视频、音乐、电影、新闻 |
 | **萝卜搜索** | [@Robosearchbot](https://t.me/Robosearchbot?start=7202424896) | 帮你发现有趣群组、频道、视频、音乐、电影、新闻 |
 | **积木搜索** | [@jimux](https://t.me/jimux?start=ref_7202424896) | 帮你发现有趣群组、频道、视频、音乐、电影、新闻 |
+| **秒搜 MiaoSou** | [官网](https://miao6bot.cc/) · [@miao6bot](https://t.me/miao6bot?start=seo) | Telegram 中文频道、群组与视频搜索引擎，支持免登录网页搜索与机器人检索，已收录 3,600 万+ 公开帖子、1,260 万+ 视频、13.8 万+ 频道与群组 |
 | ~~极搜JiSou~~| ~~[@jisou](https://t.me/jisou2?start=a_7202424896)~~ | 已注销 |
 | **🚀 机场导航** | [@vpndaohang](https://www.vpndaohang.com) | 2026年最新低价高速机场推荐、机场大全、VPN导航、机场导航 |
 | 赔钱机场      |       [官网](https://xn--mes358aby2apfg.com/register?code=ZiP66w57)      | 全网最便宜机场1元/月 |
